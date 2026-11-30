@@ -1,0 +1,29 @@
+﻿# PDF ingestion
+PyMuPDF>=1.23.0
+
+# Text processing and sentence segmentation
+spacy>=3.7.0
+
+# Embedding models
+sentence-transformers>=2.6.0
+
+# Local language models
+transformers>=4.40.0
+accelerate>=0.28.0
+
+# Deep learning
+torch>=2.1.1
+
+# Data processing and analysis
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# Utilities
+tqdm>=4.66.0
+requests>=2.31.0
+
+# Notebook and testing
+ipykernel>=6.29.0
+jupyter>=1.0.0
+pytest>=8.0.0
